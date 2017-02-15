@@ -1,0 +1,1 @@
+This page details the technology behind LandChain, technical installation and node maintainance, high-level conceptual descriptions of notable code functions and parameters, and instructions for contributing to the project by creating a github tracking issue, or by contributing code bugfixes and updates back to the main repository.
