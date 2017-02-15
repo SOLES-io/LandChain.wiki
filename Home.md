@@ -4,5 +4,5 @@ LandChain is a Hyperledger Blockchain designed for storage, notary, and processi
 
 LandChain is not a single blockchain, but a set of blockchains, by region, and there may be overlapping regions covered by many chains, and a heirarchical structure between the chains. LandChain can cover as large or small of a geographical area as needed, including just one room, or an entire planet. Provisioning your territory with LandChain will provide a full historical record of ownership records and logged transactions relating to that territory.
 
-LandChain is a free, open-source project under the Mozilla license, so feel free to look at the code and offer contributions in the form of a PR. Please see instructions on contributing feedback, bug reports, or code to the project in page on Project Technology & Contribution.
+LandChain is a free, open-source project under the Mozilla license, so feel free to look at the code and offer contributions in the form of a PR. Please see instructions on contributing feedback, bug reports, or code to the project in page on [Project Technology & Contribution](https://github.com/SOLES-io/LandChain/wiki/Project-Technology-&-Contribution).
 
