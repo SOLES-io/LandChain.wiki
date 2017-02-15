@@ -1,0 +1,1 @@
+![SOLES' Logo](http://www.soles.io/new_glowy_logo.png)
